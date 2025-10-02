@@ -1,0 +1,23 @@
+[
+  {
+    "id": "click_damage",
+    "name": "+0.5 Click Damage",
+    "description": "Your clicks deal +0.5 extra damage",
+    "type": "player",
+    "effect": { "clickDamage": 0.5 }
+  },
+  {
+    "id": "warriors",
+    "name": "Warriors",
+    "description": "Warriors will click for you",
+    "type": "bot",
+    "effect": {"warriors": 1}
+  },
+  {
+    "id": "warriors_speed",
+    "name": "Warriors Speed",
+    "description": "Warriors increase their speed",
+    "type":"bot",
+    "effect": {"warriors": 1}
+  }
+]
